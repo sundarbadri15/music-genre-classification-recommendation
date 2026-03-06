@@ -61,6 +61,7 @@ music-genre-classification-recommendation
 │
 ├── music_genre_classification.ipynb
 ├── README.md
+├── requirements.txt
 
 ## Author
 Badri Sundar  
